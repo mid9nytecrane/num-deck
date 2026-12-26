@@ -51,6 +51,10 @@ def main():
                     os.startfile("https://www.youtube.com:")
                 elif event.name == "7":
                     os.startfile("vscode:")
+                elif event.name == "8":
+                    os.startfile(r"shell:AppsFolder\38833FF26BA1D.UnigramPreview_g9c9v27vpyspw!App")
+                elif event.name == "9":
+                    os.startfile("powershell.exe")
             else:
                 print("press Num lock first.")
 
